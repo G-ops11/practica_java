@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de boleta</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Ejercicio 5</h1>
+
+        <h2>Boleta estudiantil del cuatrimestre</h2>
+
+        <p>
+            En este apartado se muestra la boleta del cuatrimestre pasado y se pueden consultar algunos datos importantes.
+        </p>
+
+        <p>
+            <strong>Alumno:</strong> Gael Romero Vázquez
+        </p>
+
+        <table>
+            <tr>
+                <th>Materia</th>
+                <th>Calificación</th>
+            </tr>
+
+            <tr>
+                <td>Programación</td>
+                <td>9</td>
+            </tr>
+
+            <tr>
+                <td>Base de Datos</td>
+                <td>8</td>
+            </tr>
+
+            <tr>
+                <td>Inglés</td>
+                <td>8</td>
+            </tr>
+
+            <tr>
+                <td>Diseño Web</td>
+                <td>10</td>
+            </tr>
+
+            <tr>
+                <td>Matemáticas</td>
+                <td>9</td>
+            </tr>
+
+            <tr>
+                <td>Aplicaciones Web</td>
+                <td>9</td>
+            </tr>
+
+            <tr>
+                <td>Sistemas Operativos</td>
+                <td>10</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <button onclick="calcularPromedio()">Calcular promedio</button>
+        <br><br>
+
+        <button onclick="notaMasAlta()">Buscar nota más alta</button>
+        <br><br>
+
+        <button onclick="consultarExtras()">Consultar extras</button>
+
+        <p id="resultadoBoleta" class="resultado"></p>
+
+        <a href="index.html">Volver al menú</a>
+
+    </div>
+
+    <script>
+        const notas = [9, 8, 8, 10, 9, 9, 10];
+
+        function calcularPromedio() {
+            let suma = notas.reduce((a, b) => a + b, 0);
+            let promedio = suma / notas.length;
+
+            document.getElementById("resultadoBoleta").innerHTML =
+                "Promedio: " + promedio.toFixed(2);
+        }
+
+        function notaMasAlta() {
+            let alta = Math.max(...notas);
+
+            document.getElementById("resultadoBoleta").innerHTML =
+                "Nota más alta: " + alta;
+        }
+
+        function consultarExtras() {
+            let extras = notas.filter(n => n === 10);
+
+            if (extras.length > 0) {
+                document.getElementById("resultadoBoleta").innerHTML =
+                    "Sí hubo " + extras.length + " extra(s), con calificación de 10.";
+            } else {
+                document.getElementById("resultadoBoleta").innerHTML =
+                    "No hubo extras con calificación de 10.";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventas Donas Cuervo TIC</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Ejercicio 4</h1>
+
+        <h2>Ventas de Donas Cuervo TIC</h2>
+
+        <p>
+            Ingresa las ventas diarias de cada sucursal para generar el reporte del día.
+        </p>
+
+        <label>Sucursal 1:</label>
+        <input type="number" id="sucursal1" value="0">
+
+        <label>Sucursal 2:</label>
+        <input type="number" id="sucursal2" value="0">
+
+        <label>Sucursal 3:</label>
+        <input type="number" id="sucursal3" value="0">
+
+        <label>Sucursal 4:</label>
+        <input type="number" id="sucursal4" value="0">
+
+        <label>Sucursal 5:</label>
+        <input type="number" id="sucursal5" value="0">
+
+        <label>Sucursal 6:</label>
+        <input type="number" id="sucursal6" value="0">
+
+        <button onclick="calcular()">Calcular ventas</button>
+
+        <div id="resultado" class="resultado"></div>
+
+        <a href="index.html">Volver al menú</a>
+
+    </div>
+
+    <script>
+        function calcular() {
+            let s1 = parseFloat(document.getElementById("sucursal1").value) || 0;
+            let s2 = parseFloat(document.getElementById("sucursal2").value) || 0;
+            let s3 = parseFloat(document.getElementById("sucursal3").value) || 0;
+            let s4 = parseFloat(document.getElementById("sucursal4").value) || 0;
+            let s5 = parseFloat(document.getElementById("sucursal5").value) || 0;
+            let s6 = parseFloat(document.getElementById("sucursal6").value) || 0;
+
+            let total = s1 + s2 + s3 + s4 + s5 + s6;
+
+            let salida = `
+                <h3>Reporte del día</h3>
+
+                <table>
+                    <tr>
+                        <th>Sucursal</th>
+                        <th>Venta diaria</th>
+                    </tr>
+
+                    <tr>
+                        <td>Sucursal 1</td>
+                        <td>$${s1}</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sucursal 2</td>
+                        <td>$${s2}</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sucursal 3</td>
+                        <td>$${s3}</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sucursal 4</td>
+                        <td>$${s4}</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sucursal 5</td>
+                        <td>$${s5}</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sucursal 6</td>
+                        <td>$${s6}</td>
+                    </tr>
+
+                    <tr>
+                        <th>Total</th>
+                        <th>$${total}</th>
+                    </tr>
+                </table>
+            `;
+
+            document.getElementById("resultado").innerHTML = salida;
+        }
+    </script>
+
+</body>
+
+</html>

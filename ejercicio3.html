@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precio de frutas con Switch</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Ejercicio 3</h1>
+
+        <h2>Precio de frutas utilizando Switch</h2>
+
+        <p>
+            Selecciona una fruta para consultar su precio por kilo.
+        </p>
+
+        <select id="fruta">
+            <option value="manzana">Manzana</option>
+            <option value="platano">Plátano</option>
+            <option value="naranja">Naranja</option>
+            <option value="uva">Uva</option>
+            <option value="mango">Mango</option>
+        </select>
+
+        <button onclick="mostrarPrecio()">Consultar precio</button>
+
+        <p id="resultado" class="resultado"></p>
+
+        <a href="index.html">Volver al menú</a>
+
+    </div>
+
+    <script>
+        function mostrarPrecio() {
+            let fruta = document.getElementById("fruta").value;
+            let precio;
+
+            switch (fruta) {
+                case "manzana":
+                    precio = "$25 por kilo";
+                    break;
+
+                case "platano":
+                    precio = "$18 por kilo";
+                    break;
+
+                case "naranja":
+                    precio = "$20 por kilo";
+                    break;
+
+                case "uva":
+                    precio = "$45 por kilo";
+                    break;
+
+                case "mango":
+                    precio = "$30 por kilo";
+                    break;
+
+                default:
+                    precio = "Fruta no disponible";
+                    break;
+            }
+
+            document.getElementById("resultado").innerHTML =
+                "El precio de la fruta seleccionada es: " + precio;
+        }
+    </script>
+
+</body>
+
+</html>

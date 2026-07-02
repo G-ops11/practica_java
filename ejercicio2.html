@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de combustible</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Ejercicio 2</h1>
+
+        <h2>Calculadora de combustible</h2>
+
+        <p>
+            Ingresa la cantidad de kilómetros recorridos para calcular los litros
+            de combustible necesarios. Se toma como referencia un consumo de 12 km por litro.
+        </p>
+
+        <input type="number" id="kilometros" placeholder="Ingresa los kilómetros">
+
+        <button onclick="calcularCombustible()">Calcular litros</button>
+
+        <p id="resultado" class="resultado"></p>
+
+        <a href="index.html">Volver al menú</a>
+
+    </div>
+
+    <script>
+        function calcularCombustible() {
+            let kilometros = document.getElementById("kilometros").value;
+            let litros = kilometros / 12;
+
+            document.getElementById("resultado").innerHTML =
+                "Litros necesarios: " + litros.toFixed(2) + " litros";
+        }
+    </script>
+
+</body>
+
+</html>

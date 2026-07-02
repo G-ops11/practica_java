@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #e9edf2;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 850px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 8px;
+    border-top: 8px solid #1f3a5f;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #1f3a5f;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #2f4f73;
+    margin: 20px 0 10px;
+    border-left: 5px solid #c9a646;
+    padding-left: 10px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #ccc;
+    margin: 20px 0;
+}
+
+ul {
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+a {
+    display: block;
+    background: #1f3a5f;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+    border-left: 6px solid #c9a646;
+}
+
+a:hover {
+    background: #2f4f73;
+    transform: translateX(5px);
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 15px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #f8f9fb;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #c9a646;
+    color: #1f3a5f;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #b08d32;
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+th {
+    background: #1f3a5f;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+}
+
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+}
+
+tr:nth-child(even) {
+    background: #f1f4f8;
+}
+
+tr:hover {
+    background: #e3e9f0;
+}
+
+footer {
+    margin-top: 30px;
+    text-align: center;
+    color: #555;
+    font-size: 15px;
+}
+
+.resultado {
+    margin-top: 15px;
+    padding: 12px;
+    background: #f1f4f8;
+    border-left: 5px solid #c9a646;
+    color: #1f3a5f;
+    font-weight: bold;
+    text-align: center;
+}
